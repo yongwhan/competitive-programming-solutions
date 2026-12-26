@@ -10,7 +10,7 @@ My contest submissions and practice solutions from five online judges. Browse by
 | [Timus](timus/) | 63 | [Browse](index/timus.md) |
 | [UVa](uva/) | 99 | [Browse](index/uva.md) |
 
-[Download the problem catalog](index/problems.csv). Archive IDs come from the original filenames. AtCoder uses historical filenames, which can differ from current task IDs. The CSV includes study labels for the reviewed examples below.
+[Download the problem catalog](index/problems.csv). Archive IDs come from the original filenames. AtCoder uses historical filenames, which can differ from current task IDs. The CSV includes study labels for the reviewed examples below and judge ratings and tags for matched Codeforces entries. Codeforces metadata comes from the [official problemset API](https://codeforces.com/apiHelp/methods#problemset.problems).
 
 ## Practice by technique
 
