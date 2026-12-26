@@ -2,8 +2,6 @@
 
 [All platforms](../README.md) · [CSV](problems.csv)
 
-| Archive ID | Source | Problem |
-| --- | --- | --- |
 | Archive ID | Source |
 | --- | --- |
 | 101 | [101.cpp](../jungol/101.cpp) |

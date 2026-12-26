@@ -2,8 +2,6 @@
 
 [All platforms](../README.md) · [CSV](problems.csv)
 
-| Archive ID | Source | Problem |
-| --- | --- | --- |
 | Archive ID | Source | Problem | Rating | Judge tags |
 | --- | --- | --- | ---: | --- |
 | 1000A | [1000A.cpp](../codeforces/1000A.cpp) | [Statement](https://codeforces.com/problemset/problem/1000/A) | 1200 | greedy, implementation |
