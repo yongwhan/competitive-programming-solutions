@@ -2,9 +2,11 @@
 
 [All platforms](../README.md) · [CSV](problems.csv)
 
+Named entries were checked against the official UVa statements.
+
 | Archive ID | Source | Problem |
 | --- | --- | --- |
-| 10003 | [10003.cpp](../uva/10003.cpp) | [Statement](https://onlinejudge.org/external/100/10003.pdf) |
+| 10003 | [10003.cpp](../uva/10003.cpp) | [Cutting Sticks](https://onlinejudge.org/external/100/10003.pdf) |
 | 10010 | [10010.cpp](../uva/10010.cpp) | [Statement](https://onlinejudge.org/external/100/10010.pdf) |
 | 10026 | [10026.cpp](../uva/10026.cpp) | [Statement](https://onlinejudge.org/external/100/10026.pdf) |
 | 10037 | [10037.cpp](../uva/10037.cpp) | [Statement](https://onlinejudge.org/external/100/10037.pdf) |
@@ -33,7 +35,7 @@
 | 10851 | [10851.cpp](../uva/10851.cpp) | [Statement](https://onlinejudge.org/external/108/10851.pdf) |
 | 10878 | [10878.cpp](../uva/10878.cpp) | [Statement](https://onlinejudge.org/external/108/10878.pdf) |
 | 10911 | [10911.cpp](../uva/10911.cpp) | [Statement](https://onlinejudge.org/external/109/10911.pdf) |
-| 10986 | [10986.cpp](../uva/10986.cpp) | [Statement](https://onlinejudge.org/external/109/10986.pdf) |
+| 10986 | [10986.cpp](../uva/10986.cpp) | [Sending email](https://onlinejudge.org/external/109/10986.pdf) |
 | 11060 | [11060.cpp](../uva/11060.cpp) | [Statement](https://onlinejudge.org/external/110/11060.pdf) |
 | 11080 | [11080.cpp](../uva/11080.cpp) | [Statement](https://onlinejudge.org/external/110/11080.pdf) |
 | 11094 | [11094.cpp](../uva/11094.cpp) | [Statement](https://onlinejudge.org/external/110/11094.pdf) |
@@ -49,14 +51,14 @@
 | 11459 | [11459.cpp](../uva/11459.cpp) | [Statement](https://onlinejudge.org/external/114/11459.pdf) |
 | 11463 | [11463.cpp](../uva/11463.cpp) | [Statement](https://onlinejudge.org/external/114/11463.pdf) |
 | 11504 | [11504.cpp](../uva/11504.cpp) | [Statement](https://onlinejudge.org/external/115/11504.pdf) |
-| 11517 | [11517.cpp](../uva/11517.cpp) | [Statement](https://onlinejudge.org/external/115/11517.pdf) |
+| 11517 | [11517.cpp](../uva/11517.cpp) | [Exact Change](https://onlinejudge.org/external/115/11517.pdf) |
 | 11581 | [11581.cpp](../uva/11581.cpp) | [Statement](https://onlinejudge.org/external/115/11581.pdf) |
 | 11631 | [11631.cpp](../uva/11631.cpp) | [Statement](https://onlinejudge.org/external/116/11631.pdf) |
 | 11650 | [11650.cpp](../uva/11650.cpp) | [Statement](https://onlinejudge.org/external/116/11650.pdf) |
 | 1172 | [1172.cpp](../uva/1172.cpp) | [Statement](https://onlinejudge.org/external/11/1172.pdf) |
 | 11747 | [11747.cpp](../uva/11747.cpp) | [Statement](https://onlinejudge.org/external/117/11747.pdf) |
 | 11790 | [11790.cpp](../uva/11790.cpp) | [Statement](https://onlinejudge.org/external/117/11790.pdf) |
-| 11831 | [11831.cpp](../uva/11831.cpp) | [Statement](https://onlinejudge.org/external/118/11831.pdf) |
+| 11831 | [11831.cpp](../uva/11831.cpp) | [Sticker Collector Robots](https://onlinejudge.org/external/118/11831.pdf) |
 | 11838 | [11838.cpp](../uva/11838.cpp) | [Statement](https://onlinejudge.org/external/118/11838.pdf) |
 | 11878 | [11878.cpp](../uva/11878.cpp) | [Statement](https://onlinejudge.org/external/118/11878.pdf) |
 | 11906 | [11906.cpp](../uva/11906.cpp) | [Statement](https://onlinejudge.org/external/119/11906.pdf) |
@@ -88,7 +90,7 @@
 | 315 | [315.cpp](../uva/315.cpp) | [Statement](https://onlinejudge.org/external/3/315.pdf) |
 | 389 | [389.cpp](../uva/389.cpp) | [Statement](https://onlinejudge.org/external/3/389.pdf) |
 | 422 | [422.cpp](../uva/422.cpp) | [Statement](https://onlinejudge.org/external/4/422.pdf) |
-| 429 | [429.cpp](../uva/429.cpp) | [Statement](https://onlinejudge.org/external/4/429.pdf) |
+| 429 | [429.cpp](../uva/429.cpp) | [Word Transformation](https://onlinejudge.org/external/4/429.pdf) |
 | 481 | [481.cpp](../uva/481.cpp) | [Statement](https://onlinejudge.org/external/4/481.pdf) |
 | 514 | [514.cpp](../uva/514.cpp) | [Statement](https://onlinejudge.org/external/5/514.pdf) |
 | 554 | [554.cpp](../uva/554.cpp) | [Statement](https://onlinejudge.org/external/5/554.pdf) |

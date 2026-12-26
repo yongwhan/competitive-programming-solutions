@@ -1,6 +1,6 @@
 # Competitive Programming Solutions
 
-My contest submissions and practice solutions from five online judges. Browse by judge, search by problem ID, or use the CSV to filter the collection.
+My contest submissions and practice solutions from five online judges. For structured practice, start with [ICPC University](https://u.icpc.global/problems/). Use this archive to look up an implementation by judge, title, problem ID, or [technique](index/by-technique.md).
 
 | Judge | Solution files | Problem index |
 | --- | ---: | --- |
@@ -10,9 +10,9 @@ My contest submissions and practice solutions from five online judges. Browse by
 | [Timus](timus/) | 63 | [Browse](index/timus.md) |
 | [UVa](uva/) | 99 | [Browse](index/uva.md) |
 
-[Download the problem catalog](index/problems.csv). Archive IDs come from the original filenames. AtCoder uses historical filenames, which can differ from current task IDs. The CSV includes study labels for the reviewed examples below and judge ratings and tags for matched Codeforces entries. Codeforces metadata comes from the [official problemset API](https://codeforces.com/apiHelp/methods#problemset.problems).
+[Download the problem catalog](index/problems.csv). Archive IDs come from the original filenames. AtCoder’s archived filenames are paired with current judge task links. Timus and selected UVa entries include judge titles. Unverified fields are blank. The CSV includes study labels for the reviewed examples below and judge ratings and tags for matched Codeforces entries. Codeforces metadata comes from the [official problemset API](https://codeforces.com/apiHelp/methods#problemset.problems).
 
-## Practice by technique
+## More samples from the archive
 
 | Practice level | Problem | Technique |
 | --- | --- | --- |
@@ -28,3 +28,5 @@ My contest submissions and practice solutions from five online judges. Browse by
 Each platform directory matches its original default-branch snapshot. Original commits retain their authors, timestamps, and hashes. The original branch tips are also available under `original/<platform>/<branch>`, including Codeforces’ `add` branch.
 
 The programs are historical submissions. Consult the judge statement for input constraints and the source for compiler requirements. Many programs use GNU C++ headers or extensions.
+
+[Report a catalog or source-link correction](CONTRIBUTING.md).
