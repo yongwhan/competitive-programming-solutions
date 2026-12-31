@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Check that the CSV and judge indexes reference the archived C++ files."""
+"""Check that sources and problem metadata agree across the archive indexes."""
 
 from collections import Counter
 import csv
+from html import unescape
 from pathlib import Path
 import re
 import sys
@@ -12,6 +13,7 @@ from urllib.parse import unquote, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 PLATFORMS = ("atcoder", "codeforces", "jungol", "timus", "uva")
 MARKDOWN_SOURCE = re.compile(r"\]\(\.\./([^\s)]+\.cpp)\)")
+MARKDOWN_LINK = re.compile(r"\[(.*?)\]\((https://[^\s)]+)\)")
 
 
 def main():
@@ -21,11 +23,13 @@ def main():
         for path in (ROOT / platform).rglob("*.cpp")
     }
     catalog = Counter()
+    metadata = {}
     errors = []
     with (ROOT / "index" / "problems.csv").open(encoding="utf-8", newline="") as file:
         for line, row in enumerate(csv.DictReader(file), start=2):
             path = row["path"]
             catalog[path] += 1
+            metadata[path] = row
             if row["platform"] != path.split("/", 1)[0] or row["archive_id"] != Path(path).stem:
                 errors.append(f"CSV row {line} disagrees with its source path: {path}")
             if row["problem_url"]:
@@ -41,6 +45,34 @@ def main():
         markdown = (ROOT / "index" / f"{platform}.md").read_text(encoding="utf-8")
         listed = Counter(unquote(path) for path in MARKDOWN_SOURCE.findall(markdown))
         expected = Counter(path for path in archived if path.startswith(f"{platform}/"))
+        for line in markdown.splitlines():
+            source = MARKDOWN_SOURCE.search(line)
+            if source is None:
+                continue
+            path = unquote(source[1])
+            row = metadata.get(path)
+            if row is None:
+                continue
+            fields = [field.strip() for field in line.strip().strip("|").split("|")]
+            expected_columns = {"jungol": 2, "codeforces": 5}.get(platform, 3)
+            if len(fields) != expected_columns:
+                errors.append(f"{platform} index has an invalid row for {path}")
+                continue
+            if fields[0] != row["archive_id"]:
+                errors.append(f"{platform} index has an incorrect archive ID for {path}")
+            if platform == "jungol":
+                continue
+            problem = MARKDOWN_LINK.fullmatch(fields[2])
+            displayed_url = problem[2] if problem else ""
+            if displayed_url != row["problem_url"] or (problem is None and fields[2]):
+                errors.append(f"{platform} index problem URL differs from CSV for {path}")
+            if problem:
+                title = unescape(re.sub(r"\\([*\\])", r"\1", problem[1]))
+                if title not in ("Statement", row["problem_title"]):
+                    errors.append(f"{platform} index problem title differs from CSV for {path}")
+            if platform == "codeforces":
+                if fields[3] != row["judge_rating"] or fields[4] != row["judge_tags"]:
+                    errors.append(f"{platform} index rating or tags differ from CSV for {path}")
         errors.extend(f"{platform} index missing {path}" for path in sorted(expected - listed))
         errors.extend(f"{platform} index has an extra entry for {path}" for path in sorted(listed - expected))
 
