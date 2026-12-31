@@ -10,7 +10,7 @@ My contest submissions and practice solutions from five online judges. For struc
 | [Timus](timus/) | 63 | [Browse](index/timus.md) |
 | [UVa](uva/) | 99 | [Browse](index/uva.md) |
 
-[Download the problem catalog](index/problems.csv). Archive IDs come from the original filenames. AtCoder’s archived filenames are paired with current judge task links. Timus and selected UVa entries include judge titles. Unverified fields are blank. The CSV includes study labels for the reviewed examples below and judge ratings and tags for matched Codeforces entries. Codeforces metadata comes from the [official problemset API](https://codeforces.com/apiHelp/methods#problemset.problems).
+[Download the problem catalog](index/problems.csv). Archive IDs come from the original filenames. AtCoder’s archived filenames are paired with current judge task links. Codeforces, Timus and selected UVa entries include verified judge titles. Unverified fields are blank. The CSV includes study labels for the reviewed examples below and judge ratings and tags for matched Codeforces entries. Codeforces metadata comes from the [official problemset API](https://codeforces.com/apiHelp/methods#problemset.problems).
 
 ## More samples from the archive
 

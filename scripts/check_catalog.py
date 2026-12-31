@@ -68,7 +68,15 @@ def main():
                 errors.append(f"{platform} index problem URL differs from CSV for {path}")
             if problem:
                 title = unescape(re.sub(r"\\([*\\])", r"\1", problem[1]))
-                if title not in ("Statement", row["problem_title"]):
+                expected_title = row["problem_title"]
+                if platform == "codeforces":
+                    if expected_title:
+                        expected_title = f"{expected_title} ({row['archive_id']})"
+                    else:
+                        expected_title = f"Codeforces {row['archive_id']}"
+                elif platform == "uva" and not expected_title:
+                    expected_title = f"UVa {row['archive_id']}"
+                if title != expected_title:
                     errors.append(f"{platform} index problem title differs from CSV for {path}")
             if platform == "codeforces":
                 if fields[3] != row["judge_rating"] or fields[4] != row["judge_tags"]:
