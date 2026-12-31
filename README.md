@@ -29,4 +29,6 @@ Each platform directory matches its original default-branch snapshot. Original c
 
 The programs are historical submissions. Consult the judge statement for input constraints and the source for compiler requirements. Many programs use GNU C++ headers or extensions.
 
+Reuse rights depend on each submission and any code it incorporates. If you plan to distribute a specific file, use its original commit and source notices to check the terms. For reusable implementations, see the [library’s licensing scope](https://github.com/yongwhan/competitive-programming-library#license).
+
 [Report a catalog or source-link correction](CONTRIBUTING.md).
