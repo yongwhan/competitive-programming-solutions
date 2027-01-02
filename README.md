@@ -4,13 +4,13 @@ My contest submissions and practice solutions from five online judges. For struc
 
 | Judge | Solution files | Problem index |
 | --- | ---: | --- |
-| [AtCoder](atcoder/) | 500 | [Browse](index/atcoder.md) |
-| [Codeforces](codeforces/) | 1,069 | [Browse](index/codeforces.md) |
-| [JUNGOL](jungol/) | 67 | [Browse](index/jungol.md) |
-| [Timus](timus/) | 63 | [Browse](index/timus.md) |
-| [UVa](uva/) | 99 | [Browse](index/uva.md) |
+| [AtCoder](atcoder/) | 500 | [AtCoder problem index](index/atcoder.md) |
+| [Codeforces](codeforces/) | 1,069 | [Codeforces problem index](index/codeforces.md) |
+| [JUNGOL](jungol/) | 67 | [JUNGOL problem index](index/jungol.md) |
+| [Timus](timus/) | 63 | [Timus problem index](index/timus.md) |
+| [UVa](uva/) | 99 | [UVa problem index](index/uva.md) |
 
-[Download the problem catalog](index/problems.csv). Archive IDs come from the original filenames. AtCoder’s archived filenames are paired with current judge task links. Codeforces, Timus and selected UVa entries include verified judge titles. Unverified fields are blank. The CSV includes study labels for the reviewed examples below and judge ratings and tags for matched Codeforces entries. Codeforces metadata comes from the [official problemset API](https://codeforces.com/apiHelp/methods#problemset.problems).
+[Open the problem catalog CSV](index/problems.csv). Archive IDs come from the original filenames. AtCoder’s archived filenames are paired with current judge task links. Codeforces, Timus and selected UVa entries include verified judge titles. Unverified fields are blank. The CSV includes study labels for the reviewed examples below and judge ratings and tags for matched Codeforces entries. Codeforces metadata comes from the [official problemset API](https://codeforces.com/apiHelp/methods#problemset.problems).
 
 ## More samples from the archive
 
