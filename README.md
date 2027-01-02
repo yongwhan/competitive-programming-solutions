@@ -14,14 +14,17 @@ My contest submissions and practice solutions from five online judges. For struc
 
 ## More samples from the archive
 
-| Practice level | Problem | Technique |
-| --- | --- | --- |
-| Introductory | [Codeforces 1A](codeforces/1A.cpp) | Integer arithmetic, ceiling division |
-| Introductory | [Codeforces 4A](codeforces/4A.cpp) | Parity |
-| Introductory | [Codeforces 71A](codeforces/71A.cpp) | String processing |
-| Introductory | [Codeforces 158A](codeforces/158A.cpp) | Array scanning |
-| Advanced | [Codeforces 61E](codeforces/61E.cpp) | Coordinate compression, Fenwick trees |
-| Advanced | [Codeforces 455C](codeforces/455C.cpp) | Disjoint sets, tree diameter |
+### Introductory
+
+- [Codeforces 1A](codeforces/1A.cpp) (integer arithmetic and ceiling division)
+- [Codeforces 4A](codeforces/4A.cpp) (parity)
+- [Codeforces 71A](codeforces/71A.cpp) (string processing)
+- [Codeforces 158A](codeforces/158A.cpp) (array scanning)
+
+### Advanced
+
+- [Codeforces 61E](codeforces/61E.cpp) (coordinate compression and Fenwick trees)
+- [Codeforces 455C](codeforces/455C.cpp) (disjoint sets and tree diameter)
 
 ## About the archive
 
